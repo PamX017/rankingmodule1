@@ -1,10 +1,10 @@
-﻿# AI Model Ranker
+# 🏆 AI Model Ranker
 
-An interactive web application built with **Python**, **Pandas**, and **Streamlit** that evaluates and ranks Large Language Models (LLMs) using **30,000+ crowdsourced conversational battle records**. Users can enter natural language queries to dynamically filter battles by domain and compare real-time model win-rate statistics.
+An interactive web application built with **Python**, **Pandas**, and **Streamlit** that evaluates and ranks Large Language Models (LLMs) using **30,000+ crowdsourced conversational battle records** from the [LMSYS Chatbot Arena Conversations](https://huggingface.co/datasets/lmsys/chatbot_arena_conversations) dataset. Users can enter natural language queries to dynamically filter battles by domain and compare real-time model win-rate statistics.
 
 ---
 
-## Key Features
+## 🚀 Key Features
 
 - **Resilient Multi-Format Data Ingestion:** Automatically parses standard JSON (`orient='records'`), newline-delimited JSON (`.jsonl`), and line-by-line fallback loading to handle malformed records gracefully.
 - **Automated Domain Classification:** Extracts initial user prompts from nested conversation arrays and classifies 30,000+ entries into distinct task domains (**Coding**, **Math**, **Creative Writing**, and **General**) using keyword-matching logic.
@@ -19,6 +19,7 @@ An interactive web application built with **Python**, **Pandas**, and **Streamli
 - **Language:** Python 3.9+
 - **Data Processing & Analytics:** Pandas, JSON, AST
 - **Frontend & Caching:** Streamlit
+- **Dataset Source:** [LMSYS Chatbot Arena Conversations (Hugging Face)](https://huggingface.co/datasets/lmsys/chatbot_arena_conversations)
 
 ---
 
@@ -27,5 +28,5 @@ An interactive web application built with **Python**, **Pandas**, and **Streamli
 ```text
 ai-model-ranker/
 ├── app.py                              # Main Streamlit application & Pandas pipeline
-├── chatbot_arena_conversations.json    # Crowdsourced LLM battle dataset (30,000+ records)
+├── requirements.txt                    # Project dependencies
 └── README.md                           # Project documentation
